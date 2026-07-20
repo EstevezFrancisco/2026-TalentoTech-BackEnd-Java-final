@@ -27,7 +27,7 @@ Prerrequisitos:
 
 1. Clonar el repositorio
 ```bash
-git clone <link-al-repositorio>
+git clone https://github.com/EstevezFrancisco/2026-TalentoTech-BackEnd-Java-final.git
 cd verduleria
 ```
 
